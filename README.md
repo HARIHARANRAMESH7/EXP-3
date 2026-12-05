@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | R.HARIHARAN| **Reg. No.:** | 26007554|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |22-11-26 | **Batch / Section:** |26ODJ084 |
 
 ---
 
@@ -47,7 +47,8 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-*[ Insert the direct connection circuit diagram here ]*
+
+<img width="954" height="1441" alt="WhatsApp Image 2026-12-05 at 10 55 31 PM" src="https://github.com/user-attachments/assets/1b1f59b2-dff3-4dbd-a6b5-e0f5a00e4158" />
 
 **Figure 1:** Staircase wiring – direct connection
 
@@ -57,16 +58,16 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 | ON | ON | ON |
+| 2 | ON | OFF | OFF |
+| 3 | OFF | ON | OFF |
+| 4 | OFF | OFF | ON |
 
 ## B. CROSS CONNECTION
 
 ### Circuit diagram
 
-*[ Insert the cross connection circuit diagram here ]*
+![Uploading WhatsApp Image 2026-12-05 at 10.55.31 PM (1).jpeg…]()
 
 **Figure 2:** Staircase wiring – cross connection
 
@@ -76,10 +77,10 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 | ON | ON | OFF |
+| 2 | ON | OFF | ON |
+| 3 | OFF | ON | ON |
+| 4 | OFF | OFF | OFF |
 
 ## SIMULATION USING PROTEUS
 
